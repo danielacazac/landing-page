@@ -1,0 +1,10 @@
+cd ~/Downloads
+unzip 7code-bottleneck.zip
+cd 7code-bottleneck
+git init
+git add .
+git commit -m "Bottleneck assessment landing page"
+git branch -M main
+gh repo create nickeone/7code-bottleneck --private
+git remote add origin https://github.com/nickeone/7code-bottleneck.git
+git push -u origin main
